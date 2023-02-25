@@ -1,1 +1,2 @@
-## Welcome to the Database-Project wiki!
+**## Welcome to the Database-Project wiki!**
+![Database Mangement System](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.javatpoint.com%2Fdbms-full-form&psig=AOvVaw3APS6MILaDf6_AyuDOAZPT&ust=1677436099900000&source=images&cd=vfe&ved=0CBAQjRxqFwoTCLi0pcmmsf0CFQAAAAAdAAAAABAJ)
