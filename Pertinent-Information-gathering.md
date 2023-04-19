@@ -1,1 +1,0 @@
-## Table 1: Information Collected by various sources by Karthik
